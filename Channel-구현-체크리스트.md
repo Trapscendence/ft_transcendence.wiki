@@ -56,3 +56,5 @@
 - Channel: 현재는 subscription이 들어오면 refetch하지만, 그냥 write와 read로 로컬 스테이트에서 하는 것이 나을까? 아폴로의 동작 원리를 정확히 모르겠다. 아폴로 캐시 등의 이유로 refetch해도 그리 비효율적이지 않은 것인지... 아니면 개선하는 것이 나은지를 모르겠다.
 - Chatting: blacklist, mutedUsers 등이 배열이라 메세지를 필터링할 때 배열을 순회해야 한다. 비효율적인 것 같은데?
 - CSS: 80%, 75vh 등이 너무 지저분하다! 어떻게 개선할 수 있지?
+- ChannelEditModal: 이전의 title, password 뜨도록
+- ChannelEditModal, ChannelCreateModal: password는 가려져 나오도록 하면 낫지 않을까? 그리고 중복이 많으니 하나의 컴포넌트로 합칠 수도?
