@@ -50,12 +50,12 @@
 - ParticipantsList: 참가자 많아지면 어떻게 되는지 확인 안함
 - Channel 컴포넌트들 height 개선 필요
 - mute 알림 Alert에서 Snackbar로 교체 시도
-* 전체적인 리팩토링: query를 상위 컴포넌트에서 한번에 하는 것이 나을까?
-* ChannelCreateModal: title 미입력시 방 생성 막기 ⭐️
-* ChannelList: subscription으로 방 목록 갱신
-* ChannelList: private, public에 따른 필터링
-* ChannelList: 랜덤 입장 구현
-* Channel: switch문 리팩토링
-* Channel: 현재는 subscription이 들어오면 refetch하지만, 그냥 write와 read로 로컬 스테이트에서 하는 것이 나을까? 아폴로의 동작 원리를 정확히 모르겠다. 아폴로 캐시 등의 이유로 refetch해도 그리 비효율적이지 않은 것인지... 아니면 개선하는 것이 나은지를 모르겠다.
-* Chatting: blacklist, mutedUsers 등이 배열이라 메세지를 필터링할 때 배열을 순회해야 한다. 비효율적인 것 같은데?
-* CSS: 80%, 75vh 등이 너무 지저분하다! 어떻게 개선할 수 있지?
+- 전체적인 리팩토링: query를 상위 컴포넌트에서 한번에 하는 것이 나을까?
+- ChannelCreateModal: title 미입력시 방 생성 막기 ⭐️
+- ChannelList: subscription으로 방 목록 갱신
+- ChannelList: private, public에 따른 필터링
+- ChannelList: 랜덤 입장 구현
+- Channel: switch문 리팩토링
+- Channel: 현재는 subscription이 들어오면 refetch하지만, 그냥 write와 read로 로컬 스테이트에서 하는 것이 나을까? 아폴로의 동작 원리를 정확히 모르겠다. 아폴로 캐시 등의 이유로 refetch해도 그리 비효율적이지 않은 것인지... 아니면 개선하는 것이 나은지를 모르겠다.
+- Chatting: blacklist, mutedUsers 등이 배열이라 메세지를 필터링할 때 배열을 순회해야 한다. 비효율적인 것 같은데?
+- CSS: 80%, 75vh 등이 너무 지저분하다! 어떻게 개선할 수 있지?
