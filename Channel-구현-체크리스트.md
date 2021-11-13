@@ -21,19 +21,16 @@
 - ChannelCreateModal 컴포넌트: gql 연결 (11/3)
 - Channel 페이지: 컴포넌트화 (11/4)
 - Chatting 컴포넌트: subscription 공부 및 gql 연결 (11/4~11/5)
-- Channel & ChannelList 페이지: 중요 동작 구현 및 스타일링 개선 및 컴포넌트 구체화 (11/6~11/7)
-- Channel & ChannelList 페이지: 세부 동작 구현 (11/9~11/13)
+- Channel & ChannelList 페이지: 중요 동작 구현 및 컴포넌트 구체화 (11/6~11/7)
+- Channel & ChannelList 페이지: 세부 동작 구현 (11/9~11/12)
     - [x] Chatting 컴포넌트: 채팅창 스크롤 맨 아래로 고정하기
-    - [x] Channel mui으로 목업 구현
     - [x] UserSummary 컴포넌트: 폭 변경하거나 아예 개선하기 -> UserSuammry는 그대로 두고, 사용할 때 <Box>로 감싸 `display: inline-block` 옵션을 주었음
     - [x] 스크롤을 SocialDrawer 안쪽으로 옮기기
     - [x] 엔터 입력 시 채팅 전송
     - [x] ban, mute, block 등을 위한 NicknameMenu 개선
     - [x] mute gql 연결 및 mute된 사람의 input 막기
     - [x] channel_role에 따라 NicknameMenu 다르게 뜨도록 구현
-    - [x] enter 구현
     - [x] 차단(blackliist) 구현 #39 
-    - [x] 방 들어갔을 때 mute, ban 정보 가져오기 #38
     - [x] editChannel 구현
 
 ### 백엔드적 이슈
