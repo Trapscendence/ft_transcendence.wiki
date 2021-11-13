@@ -24,7 +24,7 @@
 - Channel & ChannelList 페이지: 중요 동작 구현 및 컴포넌트 구체화 (11/6~11/7)
 - Channel & ChannelList 페이지: 세부 동작 구현 (11/9~11/12)
     - [x] Chatting 컴포넌트: 채팅창 스크롤 맨 아래로 고정하기
-    - [x] UserSummary 컴포넌트: 폭 변경하거나 아예 개선하기 -> UserSuammry는 그대로 두고, 사용할 때 <Box>로 감싸 `display: inline-block` 옵션을 주었음
+    - [x] UserSummary 컴포넌트: 폭 변경하거나 아예 개선하기<br>-> UserSuammry는 그대로 두고, 사용할 때 <Box>로 감싸 `display: inline-block` 옵션을 주었음
     - [x] 스크롤을 SocialDrawer 안쪽으로 옮기기
     - [x] 엔터 입력 시 채팅 전송
     - [x] ban, mute, block 등을 위한 NicknameMenu 개선
@@ -34,13 +34,12 @@
     - [x] editChannel 구현
 
 ### 백엔드적 이슈
-- in, out을 subscription으로 하는데 만약 publish를 클라이언트가 못받는 경우엔?
-    아니면 주기적으로 participants를 쿼리로 받아와야할까?
-- Channel 페이지: chat 입력시 subscription이 두번 오는 이슈 -> subscribeData에 대한 useEffect로 임시 해결
+- in, out을 subscription으로 하는데 만약 publish를 클라이언트가 못받는 경우엔? <br>아니면 주기적으로 participants를 쿼리로 받아와야할까?
+- Channel 페이지: chat 입력시 subscription이 두번 오는 이슈 <br>-> subscribeData에 대한 useEffect로 임시 해결
 - enterChannel 백엔드 에러: "null value in column \"channel_role\" of relation \"channel_user\" violates not-null constraint"
-- 이미 mute된 참가자에게 다시 mute를 걸면? -> mute 안되게 하기로...
-- 새로고침 시 mute에 대한 프론트 캐싱이 없어짐. 백엔드에서 새로 정보를 줘야 하는데... 어떻게? -> Channel에 mute, ban 등에 대한 필드 사용
-- mute 시 가끔 뜨는 `Unhandled Rejection (Error): Cannot read properties of undefined (reading 'add')` 에러는 뭘까? 새로고침 후에 다시 와서 해보면 된다... 뭐지? -> 백엔드의 mutedUser 클래스의 add 함수의 문제였어서 수정 완료
+- 이미 mute된 참가자에게 다시 mute를 걸면? <br>-> mute 안되게 하기로...
+- 새로고침 시 mute에 대한 프론트 캐싱이 없어짐. 백엔드에서 새로 정보를 줘야 하는데... 어떻게? <br>-> Channel에 mute, ban 등에 대한 필드 사용
+- mute 시 가끔 뜨는 `Unhandled Rejection (Error): Cannot read properties of undefined (reading 'add')` 에러는 뭘까? 새로고침 후에 다시 와서 해보면 된다... 뭐지? <br>-> 백엔드의 mutedUser 클래스의 add 함수의 문제였어서 수정 완료
 - channel_role과 site_role을 UserRole enum으로 둘 다 커버하는 듯?
 
 ### 추후 개선할만한 사항들
