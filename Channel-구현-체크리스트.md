@@ -14,7 +14,7 @@
 
 # FE
 
-### 전체적인 계획
+## 전체적인 계획
 - ChannelList 페이지: 컴포넌트화 (11/1)
 - ChannelListContents 컴포넌트: gql 연결 (11/2)
 - ChannelCreateModal 컴포넌트: 목업 구현 (11/3)
@@ -23,17 +23,19 @@
 - Chatting 컴포넌트: subscription 공부 및 gql 연결 (11/4~11/5)
 - Channel & ChannelList 페이지: 중요 동작 구현 및 컴포넌트 구체화 (11/6~11/7)
 - Channel & ChannelList 페이지: 세부 동작 구현 (11/9~11/12)
-    - [x] Chatting 컴포넌트: 채팅창 스크롤 맨 아래로 고정하기
-    - [x] UserSummary 컴포넌트: 폭 변경하거나 아예 개선하기<br>-> UserSuammry는 그대로 두고, 사용할 때 <Box>로 감싸 `display: inline-block` 옵션을 주었음
-    - [x] 스크롤을 SocialDrawer 안쪽으로 옮기기
-    - [x] 엔터 입력 시 채팅 전송
-    - [x] ban, mute, block 등을 위한 NicknameMenu 개선
-    - [x] mute gql 연결 및 mute된 사람의 input 막기
-    - [x] channel_role에 따라 NicknameMenu 다르게 뜨도록 구현
-    - [x] 차단(blackliist) 구현 #39 
-    - [x] editChannel 구현
 
-### 백엔드적 이슈
+### 구현한 세부 동작
+- [x] Chatting 컴포넌트: 채팅창 스크롤 맨 아래로 고정하기
+- [x] UserSummary 컴포넌트: 폭 변경하거나 아예 개선하기<br>-> UserSuammry는 그대로 두고, 사용할 때 <Box>로 감싸 `display: inline-block` 옵션을 주었음
+- [x] 스크롤을 SocialDrawer 안쪽으로 옮기기
+- [x] 엔터 입력 시 채팅 전송
+- [x] ban, mute, block 등을 위한 NicknameMenu 개선
+- [x] mute gql 연결 및 mute된 사람의 input 막기
+- [x] channel_role에 따라 NicknameMenu 다르게 뜨도록 구현
+- [x] 차단(blackliist) 구현 #39 
+- [x] editChannel 구현
+
+## 직면한 백엔드적 이슈
 - in, out을 subscription으로 하는데 만약 publish를 클라이언트가 못받는 경우엔? <br>아니면 주기적으로 participants를 쿼리로 받아와야할까?
 - Channel 페이지: chat 입력시 subscription이 두번 오는 이슈 <br>-> subscribeData에 대한 useEffect로 임시 해결
 - enterChannel 백엔드 에러: "null value in column \"channel_role\" of relation \"channel_user\" violates not-null constraint"
@@ -42,7 +44,7 @@
 - mute 시 가끔 뜨는 `Unhandled Rejection (Error): Cannot read properties of undefined (reading 'add')` 에러는 뭘까? 새로고침 후에 다시 와서 해보면 된다... 뭐지? <br>-> 백엔드의 mutedUser 클래스의 add 함수의 문제였어서 수정 완료
 - channel_role과 site_role을 UserRole enum으로 둘 다 커버하는 듯?
 
-### 추후 개선할만한 사항들
+## 추후 개선할만한 사항들
 - ParticipantsList: 참가자 많아지면 어떻게 되는지 확인 안함
 - Channel 컴포넌트들 height 개선 필요
 - mute 알림 Alert에서 Snackbar로 교체 시도
