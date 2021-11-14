@@ -24,7 +24,7 @@
 - Channel & ChannelList 페이지: 중요 동작 구현 및 컴포넌트 구체화 (11/6~11/7)
 - Channel & ChannelList 페이지: 세부 동작 구현 (11/9~11/12)
 
-### 💦 세부 동작 구현
+### 세부 동작 구현
 - [x] Chatting 컴포넌트: 채팅창 스크롤 맨 아래로 고정하기
 - [x] UserSummary 컴포넌트: 폭 변경하거나 아예 개선하기<br>-> UserSuammry는 그대로 두고, 사용할 때 <Box>로 감싸 `display: inline-block` 옵션을 주었음
 - [x] 스크롤을 SocialDrawer 안쪽으로 옮기기
@@ -35,7 +35,7 @@
 - [x] 차단(blackliist) 구현 #39 
 - [x] editChannel 구현
 
-### 💦 직면한 백엔드적 이슈
+### 직면한 백엔드적 이슈
 - in, out을 subscription으로 하는데 만약 publish를 클라이언트가 못받는 경우엔? <br>아니면 주기적으로 participants를 쿼리로 받아와야할까?
 - Channel 페이지: chat 입력시 subscription이 두번 오는 이슈 <br>-> subscribeData에 대한 useEffect로 임시 해결
 - enterChannel 백엔드 에러: "null value in column \"channel_role\" of relation \"channel_user\" violates not-null constraint"
